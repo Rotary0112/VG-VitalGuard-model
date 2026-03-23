@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+
+# env
+venv/
+.conda/
+
+# models
+*.pkl
+
+# data
+data/
+csv_data/
+*.csv
+
+# db
+*.db
+
+# logs
+*.log
+
+# env file
+.env
+
+# vscode
+.vscode/
