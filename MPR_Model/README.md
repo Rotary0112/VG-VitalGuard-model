@@ -1,10 +1,10 @@
-# MPR_Model
-MPR_Model 是基於機器學習的多元多項式水質分析模型，可幫助您快速分析 DO、BOD、NH3-N、EC 及 SS 等水質資料，並基於水質指標（Water Quality Index, WQI、WQI5）進行評估。  
+# VG-VitalGuard-model
+
 
 # 如何使用
 1. 首先您需要 Clone 此專案。  
 ```bash
-git clone https://github.com/KageRyo/MPR_Model.git
+git clone https://github.com/Rotary0112/VG-VitalGuard-model.git
 ```
 2. 接著您必須安裝所需的函式庫。  
 > 請確保您的裝置中有可使用的 Python 版本。  
@@ -16,18 +16,18 @@ pip install -r requirements.txt
 4. 進入 MPR_Model 的路徑後於 Terminal 中執行 MPR_Model。  
 ```bash
 cd MPR_Model
-python3 main.py
+python main.py
 ```
 
 # 建議
 - 本應用程式可接收之CSV格式如下：
 
-| DO     	| BOD     	| NH3N     	| EC     	| SS     	|
-|--------	|---------	|----------	|--------	|--------	|
-| DO數值 	| BOD數值 	| NH3N數值 	| EC數值 	| SS數值 	|
-| ...    	                                          	|
+| timestamp | heart_rate | spo2 | temperature | pressure | altitude | x | y |
+|-----------|------------|------|------------|----------|----------|---|---|
+| 時間數值   | 心率數值   | 血氧數值 | 溫度數值 | 氣壓數值 | 海拔數值 | X數值 | Y數值 |
+| ...      | ...        | ...  | ...        | ...      | ...      | ... | ... |
   
-- 您可以搭配 [WaterMirror](https://github.com/KageRyo/WaterMirror) 作為前端行動裝置應用程式使用。
+- 您可以搭配 [VG-VitalGuard](github.com/Rotary0112/VG-VitalGuard) 作為前端行動裝置應用程式使用。
 - 當然，您也可以在不違反 [Apache License 2.0](LICENSE) 的前提下自由修改。
 
 ## 貢獻
@@ -35,9 +35,7 @@ python3 main.py
 
 ## LICENSE  
 本程式採用 Apache License 2.0 授權 - 有關詳細信息，請參閱 [LICENSE](LICENSE) 文件。  
-有任何疑問請洽 kageryo@coderyo.com  
-+ 張健勳 Chien-Hsun, Chang [@KageRyo](https://github.com/KageRyo)   
-+ 吳國維 Kuo-Wei, Wu [@RRAaru](https://github.com/RRAaru)
+有任何疑問請洽 rotary477817@gmail.com  
 
-${{\color{orange}{\textsf{本作品為 張健勳 與 吳國維 用於「國立臺中科技大學智慧生產工程系」畢業專題之作品，其著作權由兩人共同擁有。}}}}\$  
-${{\color{yellow}{\textsf{特別感謝「國立臺中科技大學智慧生產工程系」蔡文宗 教授指導。}}}}\$  
+${{\color{orange}{\textsf{本作品為 鄭喬予 、 陳柿妤 、 陳昱辰 與 李崧碩 用於「國立臺中科技大學人工智慧應用工程學士學位學程」畢業專題之作品，其著作權由四人共同擁有。}}}}\$  
+${{\color{yellow}{\textsf{特別感謝「國立臺中科技大學人工智慧應用工程學士學位學程」蔡文宗 教授 與 江茂綸 教授 指導。}}}}\$  
